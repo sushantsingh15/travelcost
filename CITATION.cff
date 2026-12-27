@@ -3,6 +3,7 @@ message: "If you use this software, please cite it."
 title: "travelcost: the travel cost method in Python"
 type: software
 version: 0.1.0
+date-released: "2026-12-27"
 repository-code: "https://github.com/sushantsingh15/travelcost"
 license: MIT
 authors:
