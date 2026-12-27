@@ -4,6 +4,12 @@ title: "travelcost: the travel cost method in Python"
 type: software
 version: 0.1.0
 date-released: "2026-12-27"
+doi: "10.5281/zenodo.25686772"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25686772"
+    description: "DOI for all versions. It always points to the latest one."
+url: "https://pypi.org/project/travelcost/"
 repository-code: "https://github.com/sushantsingh15/travelcost"
 license: MIT
 authors:

@@ -1,5 +1,9 @@
 # travelcost
 
+[![tests](https://github.com/sushantsingh15/travelcost/actions/workflows/test.yml/badge.svg)](https://github.com/sushantsingh15/travelcost/actions/workflows/test.yml)
+[![PyPI](https://img.shields.io/pypi/v/travelcost)](https://pypi.org/project/travelcost/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25686772.svg)](https://doi.org/10.5281/zenodo.25686772)
+
 The travel cost method in Python. It turns the trips people make to a park, lake
 or forest into the money value of a visit.
 
@@ -146,6 +150,14 @@ The scripts are in `validation/`.
   individual travel cost method with consumer-specific values of travel time
   savings. *Environmental and Resource Economics*, 74, 961-984. Data:
   [Zenodo 25309700](https://zenodo.org/records/25309700), CC BY 4.0.
+
+## Cite
+
+> Singh, Sushant Kumar (2026). travelcost: the travel cost method in Python.
+> Zenodo. https://doi.org/10.5281/zenodo.25686772
+
+This DOI covers all versions and points to the newest one. Please also give the
+version you used.
 
 ## Author
 
