@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "travelcost"
+dynamic = ["version"]
+description = "Travel cost method in Python: value a park, lake or forest from the trips people make"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sushant Kumar Singh" }]
+requires-python = ">=3.10"
+keywords = ["travel cost method", "environmental economics", "recreation demand", "nonmarket valuation", "consumer surplus", "endogenous stratification"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "formulaic>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/sushantsingh15/travelcost"
+Issues = "https://github.com/sushantsingh15/travelcost/issues"
+Changelog = "https://github.com/sushantsingh15/travelcost/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.hatch.version]
+path = "src/travelcost/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "validation", "README.md", "CHANGELOG.md", "CITATION.cff", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: downloads real survey data once"]
+
+[tool.ruff]
+line-length = 110

@@ -1,0 +1,8 @@
+{
+  "title": "travelcost: the travel cost method in Python",
+  "description": "A Python package for single-site recreation demand models. It handles household, visitors-only and on-site surveys, and gives the value of a trip with its confidence interval.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Singh, Sushant Kumar", "orcid": "0000-0001-6065-6050"}],
+  "keywords": ["travel cost method", "environmental economics", "recreation demand", "nonmarket valuation"]
+}
